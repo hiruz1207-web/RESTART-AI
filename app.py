@@ -847,7 +847,7 @@ energy=task.get("energy", "Okay"),
 
 previous_attempts=task["times_postponed"]
 
-        st.markdown("### 🧠 RESTART Intelligence Analysis")
+                )("### 🧠 RESTART Intelligence Analysis")
 
         col1, col2 = st.columns(2)
 
@@ -949,4 +949,6 @@ previous_attempts=task["times_postponed"]
             storage.delete_task(DB_PATH, selected_id)
             st.session_state.pop(f"path_{selected_id}", None)
             st.rerun()
+
+
 
