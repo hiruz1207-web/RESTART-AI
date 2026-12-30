@@ -838,9 +838,14 @@ with tab_restart:
                 7 if task["times_postponed"] >= 2 else 0
             ),
             available_minutes=available,
-            now=now,
-            previous_attempts=task["times_postponed"]
-        )
+
+now=now,
+
+obstacle=task.get("blocker", ""),
+
+energy=task.get("energy", "Okay"),
+
+previous_attempts=task["times_postponed"]
 
         st.markdown("### 🧠 RESTART Intelligence Analysis")
 
